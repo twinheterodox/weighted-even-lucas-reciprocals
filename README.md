@@ -1,5 +1,7 @@
 # Weighted reciprocal Lucas sums
 
+The maintained edition is in [lambert-series-and-recurrences/weighted-even-lucas-reciprocals](https://github.com/twinheterodox/lambert-series-and-recurrences/tree/main/weighted-even-lucas-reciprocals). [Read the paper](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/main/weighted-even-lucas-reciprocals/output/pdf/weighted-even-lucas-reciprocals.pdf) or open the collection for its source and verification files.
+
 ## Higher weighted Lucas sums and even q-beta values
 
 Write $B_j=\sum_{m\ge1}m^{2j-1}/L_{2m}$. For some $2\le j\le10$, the numbers $1,B_1,B_j$ are linearly independent over $\mathbb Q$. The family contains an infinite linearly independent subfamily. Both conclusions hold with $L_{2am}$ in the denominator for every fixed positive integer $a$.
